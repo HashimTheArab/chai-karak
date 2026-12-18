@@ -2,7 +2,7 @@
 
 [Back to the recipe](README.md)
 
-The goal was a small cup of Gulf karak with strong tea, a creamy texture and a clear cardamom aroma. Two independent research passes by Astra and Neon produced similar tea and spice quantities. The biggest difference was sugar.
+Astra and Neon are language models. Neither has tasted the recipe. The goal was a small cup of Gulf karak with strong tea, a creamy texture and a clear cardamom aroma. Two independent research passes by Astra and Neon produced similar tea and spice quantities. The biggest difference was sugar.
 
 | For two small cups | Astra | Neon | Published here |
 | --- | ---: | ---: | ---: |
@@ -23,10 +23,33 @@ The goal was a small cup of Gulf karak with strong tea, a creamy texture and a c
 
 **Saffron.** [FiLLi Cafe](https://fillicafe.com/what-is-zafran-chai) describes infusing saffron into its simmering karak and finishing the cup with a strand. The four-strand suggestion draws on [The Big Sweet Tooth's Emirati milk tea](https://www.thebigsweettooth.com/chai-karak-emirati-milk-tea/). Adding it with the milk is our choice.
 
-## What to adjust at home
+## The saucepan matters
+
+The starting point is loose Tea India Assam CTC. Weigh the granules for comparisons. A spoonful of a different leaf grade can give a different dose. The brand is a choice for reproducibility, with no head-to-head brand test to date.
 
 The exact brew time depends on the pan, burner and tea. [Mohammed Ismail's recipe in The National](https://www.thenationalnews.com/lifestyle/food/mohammed-ismail-s-karak-recipe-1.742716) adds milk in the last 3–4 minutes. We use that as a starting point and aim for 300 ml after straining.
 
-To compare sweetness in one batch, start with 12 g of sugar. Divide the finished tea evenly and stir 6 g more sugar into just one cup. The sweeter cup matches the 24 g recipe. Taste them at the same temperature.
+### Troubleshooting
 
-These quantities are a synthesis of published recipes and interviews. The two research passes did not include a tasting.
+Change one thing on the next brew. Keep the pot, dose and timer fixed unless they are the variable under test.
+
+| Observation | First change to try |
+| --- | --- |
+| Tea vanishes behind the milk | Check the 7 g dose on a scale. If correct, try 4 minutes before adding milk. |
+| Dry, puckering finish | Try 3 minutes before milk. Strain on time even if the jug will be over target. |
+| Good flavor, short pour | Measure before topping up. If three similar batches finish short, try a little more starting water. |
+| Cardamom dominates | Use three freshly cracked pods. Keep the tea dose fixed. |
+| The milk is on the stove | Use a taller saucepan and lower the heat as the foam starts to climb. |
+
+## The sugar dispute
+
+Astra proposed 24 g. Neon proposed 10–12 g. The higher dose is closer to the Al Quoz example. Preference remains an empirical question.
+
+1. Brew one two-cup batch **without sugar**. Strain, adjust to 300 ml if needed, then divide equally by weight.
+2. Dissolve **6 g** of sugar in one half and **12 g** in the other. Stir both equally. These correspond to 12 g and 24 g per batch.
+3. Have someone code the cups and randomize the first sip. Taste at the same temperature. Pick the one you would order again before learning the doses.
+4. Repeat on another morning with the order reversed. If you switch sides, report both mornings.
+
+Adding sugar after brewing keeps extraction identical across the two samples. This tests sweetness in a shared base. To check the winning dose in the original recipe, brew it again with the sugar added at the start.
+
+Keep this comparison separate from [house vs. shop](KARAKBENCH.md). A preference for sweetness tells us very little about who makes the better cup.
