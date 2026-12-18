@@ -1,10 +1,8 @@
-# Chai Karak · شاي كرك
+# ![Chai Karak · شاي كرك — A version-controlled recipe for two cups of tea. 2 cups, 15 minutes, 4 unit tests.](Chai-Karak-banner.png)
 
 Two frontier models independently researched the perfect cup of chai karak. They agreed on the tea, disagreed on sugar by a factor of two, and were both disqualified from the taste test.
 
-**[Make two cups](#recipe) · [Save the recipe card](Chai-Karak.png) · [Run KarakBench](#karakbench) · [Read the research](RESEARCH.md)**
-
-[![KarakBench. Can AI beat a one-dirham cup of tea? Two identical paper cups marked 318 and 742. Which one would you order again?](KarakBench.png)](KARAKBENCH.md)
+**[Make two cups](#recipe) · [Phone card](#phone-card) · [Run KarakBench](#karakbench) · [Read the research](RESEARCH.md)**
 
 ## Recipe
 
@@ -37,7 +35,15 @@ The goal is the cup you get through a car window in Dubai. Strong Assam up front
 - **Spices.** For classic karak, use cardamom alone. For a floral finish inspired by FiLLi's zafran karak, add the four saffron strands with the milk. Leave ginger, cloves, cinnamon and rose water out of the first batch so you can taste the tea and cardamom clearly.
 - **Sweetness.** The full 24 g gives a sweet cafeteria-style cup. For a less sweet batch, start with 12 g and taste before serving.
 
+### Phone card
+
+<a href="Chai-Karak.png"><img src="Chai-Karak.png" width="360" alt="Chai Karak recipe card for 2 small cups in 15 minutes. Crack the cardamom, brew the tea, simmer with milk, strain and pour."></a>
+
+[Save the full-size recipe card to your phone (1200 × 2040 PNG)](https://raw.githubusercontent.com/HashimTheArab/chai-karak/main/Chai-Karak.png)
+
 ## KarakBench
+
+[![KarakBench. Can AI beat a one-dirham cup of tea? Two identical paper cups marked 318 and 742. Which one would you order again?](KarakBench.png)](KARAKBENCH.md)
 
 The [reference implementation](https://gulfnews.com/going-out/piping-hot-sweet-karak-chai-is-a-daily-necessity-for-many-in-dubai-1.786176) is a Dubai cafeteria that reported serving 5,000 cups a day at one dirham each. It also has a drive-through, in the sense that you stay in your car.
 
