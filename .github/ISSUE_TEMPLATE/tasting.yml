@@ -1,0 +1,43 @@
+name: KarakBench tasting
+description: Report a blind comparison with your usual shop order.
+title: "[KarakBench] "
+body:
+  - type: input
+    id: order
+    attributes:
+      label: Shop order
+      description: Include city, drink and price. No personal details.
+    validations:
+      required: true
+  - type: textarea
+    id: house
+    attributes:
+      label: House brew
+      description: Identify the recipe and any changes. For a new model run, include the model, date and recipe. Record the pan diameter, times and yield.
+      placeholder: Tea India Assam CTC 7 g, Rainbow 100 ml, sugar 24 g ...
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Serving conditions
+      description: How were the cups blinded and ordered? Include travel time, temperature differences and any deviations.
+    validations:
+      required: true
+  - type: textarea
+    id: votes
+    attributes:
+      label: Ballots
+      value: |
+        House picks =
+        Shop picks =
+        Ties =
+        Withdrawals =
+        Independent batches =
+    validations:
+      required: true
+  - type: textarea
+    id: taste
+    attributes:
+      label: What decided it?
+      description: Include the tasters’ words before the reveal, without names.
